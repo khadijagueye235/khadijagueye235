@@ -1,8 +1,8 @@
 <div align="center">
 
-# Bonjour, je suis Khadidiatou Gueye 👋
+<img src="banner.svg" alt="Khadidiatou Gueye, Data et IA" width="100%">
 
-**En formation Data & Intelligence Artificielle · Orange Digital Center, Dakar**
+### Des réseaux à l’intelligence artificielle 🚀
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Me%20contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khadidiatou-gueye)
 [![Email](https://img.shields.io/badge/Email-M'écrire-D9785B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaygueye235@gmail.com)
@@ -22,12 +22,30 @@ Issue d'un parcours en Réseaux & Télécommunications, je me forme à l'IA et �
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
 
-## Projets phares (en équipe)
+## ⭐ Projets phares (en équipe)
 
-| Projet | Ma contribution |
-|---|---|
-| [**Agent IA de visites immobilières**](https://github.com/khadijagueye235/sama-ker-agent) | Intégration Gmail, envoi après validation humaine, protection contre l'injection de prompt |
-| [**Assistant vocal de FAQ**](https://github.com/khadijagueye235/Assistant-vocal-de-FAQ) | Interface web Gradio, essais et documentation |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🏠 Agent IA de visites
+`LangGraph` `MCP` `API Gmail`
+
+**Mon rôle :** intégration Gmail, envoi après validation humaine, protection contre l'injection de prompt.
+
+[**Voir le projet →**](https://github.com/khadijagueye235/sama-ker-agent)
+</td>
+<td width="50%" valign="top">
+
+### 🎙️ Assistant vocal de FAQ
+`Gradio` `Reconnaissance vocale` `Recherche sémantique`
+
+**Mon rôle :** interface web, essais et documentation.
+
+[**Voir le projet →**](https://github.com/khadijagueye235/Assistant-vocal-de-FAQ)
+</td>
+</tr>
+</table>
 
 ## Ateliers
 - [Préparation de données textuelles](https://github.com/khadijagueye235/Atelier_Preparation-de-Donnees-Textuelles-)
