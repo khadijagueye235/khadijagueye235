@@ -12,6 +12,34 @@
 ## À propos
 Issue d'un parcours en Réseaux & Télécommunications, je me forme à l'IA et à la data science. J'apprends en construisant.
 
+## 🧊 Mes briques de compétences
+
+<img src="parcours3d.svg" alt="Réseaux, Python, Data, Machine Learning, Agents IA" width="100%">
+
+## 🧭 Mon parcours
+
+```mermaid
+flowchart LR
+    A([🌐 Réseaux et Télécoms]) --> B([⚙️ DevOps]) --> C([🤖 Data et IA à l'ODC])
+    style A fill:#2563EB,color:#fff
+    style B fill:#059669,color:#fff
+    style C fill:#A855F7,color:#fff
+```
+
+## 🔁 Comment fonctionne notre agent IA
+
+```mermaid
+flowchart LR
+    E([📧 Email client]) --> L([🧠 Agent LangGraph]) --> V{👤 Validation humaine}
+    V -->|accord| S([✅ Envoi])
+    V -->|refus| R([✋ Rien n'est envoyé])
+    style E fill:#2563EB,color:#fff
+    style L fill:#A855F7,color:#fff
+    style V fill:#EAB308,color:#000
+    style S fill:#059669,color:#fff
+    style R fill:#C2553B,color:#fff
+```
+
 ## Technologies
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
