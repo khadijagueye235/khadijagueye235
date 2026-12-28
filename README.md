@@ -1,16 +1,36 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**khadijagueye235/khadijagueye235** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Bonjour, je suis Khadidiatou Gueye 👋
 
-Here are some ideas to get you started:
+**En formation Data & Intelligence Artificielle · Orange Digital Center, Dakar**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Me%20contacter-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khadidiatou-gueye)
+[![Email](https://img.shields.io/badge/Email-M'écrire-D9785B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khaygueye235@gmail.com)
+
+</div>
+
+## À propos
+Issue d'un parcours en Réseaux & Télécommunications, je me forme à l'IA et à la data science. J'apprends en construisant.
+
+## Technologies
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-bases-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-333333?style=flat-square&logo=linux&logoColor=white)
+
+## Projets phares (en équipe)
+
+| Projet | Ma contribution |
+|---|---|
+| [**Agent IA de visites immobilières**](https://github.com/khadijagueye235/sama-ker-agent) | Intégration Gmail, envoi après validation humaine, protection contre l'injection de prompt |
+| [**Assistant vocal de FAQ**](https://github.com/khadijagueye235/Assistant-vocal-de-FAQ) | Interface web Gradio, essais et documentation |
+
+## Ateliers
+- [Préparation de données textuelles](https://github.com/khadijagueye235/Atelier_Preparation-de-Donnees-Textuelles-)
+- [Préparation d'images](https://github.com/khadijagueye235/Atelier_prepa_donnees_images)
+- [Données tabulaires](https://github.com/khadijagueye235/atelier_donnes_tabulaires)
+- [Machine Learning avec scikit-learn](https://github.com/khadijagueye235/atelier_scikit-learn_iot-)
